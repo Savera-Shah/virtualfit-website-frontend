@@ -1,0 +1,146 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!-- HOME -->
+<section id="home">
+
+    <div class="hero-box">
+
+        <h1>Welcome To Virtual Try-On</h1>
+
+        <p>
+            Experience the future of fashion with
+            AI-powered virtual try-on technology.
+        </p>
+
+        <button class="hero-btn">
+            Try Before You Buy
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY -->
+<section id="gallery">
+
+    <!-- FEMALE COLLECTION -->
+    <h2>Female Collection</h2>
+
+    <div class="grid">
+
+        {% for p in products if p.category == 'women' %}
+
+        <div class="card">
+
+            <img src="{{ url_for('static', filename=p.image) }}">
+
+            <h3>{{ p.name }}</h3>
+
+            <p>Rs {{ p.price }}</p>
+
+            <!-- VIEW BUTTON -->
+            <button onclick='viewProduct(
+                "{{ p.image }}",
+                "{{ p.name }}",
+                "{{ p.price }}",
+                "{{ p.description }}"
+            )'>
+                View
+            </button>
+
+            <!-- TRYON BUTTON -->
+            <button onclick='goTry("{{ p.image }}")'>
+                Try-On
+            </button>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+
+    <!-- MALE COLLECTION -->
+    <h2>Male Collection</h2>
+
+    <div class="grid">
+
+        {% for p in products if p.category == 'men' %}
+
+        <div class="card">
+
+            <img src="{{ url_for('static', filename=p.image) }}">
+
+            <h3>{{ p.name }}</h3>
+
+            <p>Rs {{ p.price }}</p>
+
+            <!-- VIEW BUTTON -->
+            <button onclick='viewProduct(
+                "{{ p.image }}",
+                "{{ p.name }}",
+                "{{ p.price }}",
+                "{{ p.description }}"
+            )'>
+                View
+            </button>
+
+            <!-- TRYON BUTTON -->
+            <button onclick='goTry("{{ p.image }}")'>
+                Try-On
+            </button>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+<section class="about-section">
+
+    <h1>About Our Project</h1>
+
+    <p>
+        This Deep Learning-based Virtual Try-On System allows users to visualize clothing on themselves before purchasing. 
+        It also includes a recommendation system and chatbot support.
+    </p>
+
+    <h2>Project Vision</h2>
+
+    <p>
+        The vision of this project is to modify online fashion shopping by
+making it more intelligent, personalized, and interactive. The system
+aims to make online experiences better for shopping by combining
+virtual try-on technology with smart product recommendations and
+a natural language chatbot, that allow users to make better
+decisions easily and confidently.
+    </p>
+
+    <h2>Group Members</h2>
+
+    <div class="team">
+
+        <p>Savera Shah - FRONTEND DEVELOPER</p>
+        <p>Humza Aziz - BACKEND DEVELOPER</p>
+        <p>Ayesha Khurshid - BACKEND DEVELOPER</p>
+        <p>Bisma Amir - DOCUMENTATION</p>
+
+    </div>
+        <h2>SUPERVISOR</h2>
+
+    <div class="team">
+
+        <p>DR. ENGR IMRAN KHAN</p>
+        
+
+    </div>
+
+
+</section>
+
+{% endblock %}
+

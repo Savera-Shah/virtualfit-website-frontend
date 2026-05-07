@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}VirtualFit{% endblock %}</title>
+    
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">VirtualFit</div>
+
+    <div class="nav-box">
+
+        <a href="/">Home</a>
+
+        <div class="dropdown">
+
+            <a href="/gallery_page">Gallery ▼</a>
+
+            <div class="dropdown-content">
+                <a href="/gallery_page?type=men">Male</a>
+                <a href="/gallery_page?type=women">Female</a>
+            </div>
+
+        </div>
+
+        <a href="/about_page">About</a>
+
+    </div>
+
+</header>
+
+
+{% block content %}{% endblock %}
+
+
+<!-- CHATBOT -->
+<div id="chatbot-btn" onclick="toggleChat()">🤖</div>
+
+<div id="chatbot-box">
+
+    <div class="chat-header">
+        <span>AI Chatbot</span>
+        <button onclick="toggleChat()">✖</button>
+    </div>
+
+    <div class="chat-body" id="chat-body">
+        <p>Hi! How can I help you?</p>
+    </div>
+
+    <div class="chat-footer">
+        <input type="text" id="chat-input" placeholder="Type message...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+</div>
+
+
+<!-- POPUP -->
+<div id="popup">
+
+    <div class="popup-box">
+
+        <button class="close-btn" onclick="closePopup()">×</button>
+
+        <div class="popup-left">
+            <img id="pImg">
+        </div>
+
+        <div class="popup-right">
+
+            <h1 id="pName"></h1>
+
+            <div class="price" id="pPrice"></div>
+
+            <p class="desc" id="pDesc"></p>
+
+            <div class="btn-group">
+                <button class="cart-btn">Add To Cart</button>
+                <button class="try-btn" id="tryBtn">Try-On</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

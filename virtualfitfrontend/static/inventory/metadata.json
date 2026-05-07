@@ -1,0 +1,793 @@
+[
+  {
+    "id": "001",
+    "filename": "img_01.jpg",
+    "folder": "Men-Cloths",
+    "name": "Black Men's Top 01",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "black",
+      "white"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3500
+  },
+  {
+    "id": "002",
+    "filename": "img_02.jpg",
+    "folder": "Men-Cloths",
+    "name": "Grey Men's Top 02",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "grey",
+      "navy"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3200
+  },
+  {
+    "id": "003",
+    "filename": "img_03.jpg",
+    "folder": "Men-Cloths",
+    "name": "Navy Men's Top 03",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "navy",
+      "brown"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 4000
+  },
+  {
+    "id": "004",
+    "filename": "img_04.jpg",
+    "folder": "Men-Cloths",
+    "name": "Blue Men's Top 04",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "blue"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 2800
+  },
+  {
+    "id": "005",
+    "filename": "img_05.jpg",
+    "folder": "Men-Cloths",
+    "name": "Grey Men's Top 05",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "grey",
+      "teal"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3000
+  },
+  {
+    "id": "006",
+    "filename": "img_06.jpg",
+    "folder": "Men-Cloths",
+    "name": "Black Men's Top 06",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "black",
+      "navy"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 4500
+  },
+  {
+    "id": "007",
+    "filename": "img_07.jpg",
+    "folder": "Men-Cloths",
+    "name": "Blue Men's Top 07",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "blue",
+      "red"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 2600
+  },
+  {
+    "id": "008",
+    "filename": "img_08.jpg",
+    "folder": "Men-Cloths",
+    "name": "White Men's Top 08",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "white",
+      "brown"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 2900
+  },
+  {
+    "id": "009",
+    "filename": "img_09.jpg",
+    "folder": "Men-Cloths",
+    "name": "Blue Men's Top 09",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "blue"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3100
+  },
+  {
+    "id": "010",
+    "filename": "img_10.jpg",
+    "folder": "Men-Cloths",
+    "name": "Yellow Men's Top 10",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "yellow"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 2700
+  },
+  {
+    "id": "011",
+    "filename": "img_11.jpg",
+    "folder": "Men-Cloths",
+    "name": "White Men's Top 11",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "white",
+      "grey"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3300
+  },
+  {
+    "id": "012",
+    "filename": "img_12.jpg",
+    "folder": "Men-Cloths",
+    "name": "Red Men's Top 12",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "red"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 2400
+  },
+  {
+    "id": "013",
+    "filename": "img_13.jpg",
+    "folder": "Men-Cloths",
+    "name": "Yellow Men's Top 13",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "yellow"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 2600
+  },
+  {
+    "id": "014",
+    "filename": "img_14.jpg",
+    "folder": "Men-Cloths",
+    "name": "Brown Men's Top 14",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "brown"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3400
+  },
+  {
+    "id": "015",
+    "filename": "img_15.jpg",
+    "folder": "Men-Cloths",
+    "name": "White Men's Top 15",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "white",
+      "grey"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3600
+  },
+  {
+    "id": "016",
+    "filename": "img_16.jpg",
+    "folder": "Men-Cloths",
+    "name": "White Men's Top 16",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "white",
+      "grey"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3700
+  },
+  {
+    "id": "017",
+    "filename": "img_17.jpg",
+    "folder": "Men-Cloths",
+    "name": "Brown Men's Top 17",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "brown"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3000
+  },
+  {
+    "id": "018",
+    "filename": "img_18.jpg",
+    "folder": "Men-Cloths",
+    "name": "White Men's Top 18",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "white",
+      "blue"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3900
+  },
+  {
+    "id": "019",
+    "filename": "img_19.jpg",
+    "folder": "Men-Cloths",
+    "name": "Brown Men's Top 19",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "brown"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3100
+  },
+  {
+    "id": "020",
+    "filename": "img_20.jpg",
+    "folder": "Men-Cloths",
+    "name": "Navy Men's Top 20",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "navy",
+      "grey"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 4200
+  },
+  {
+    "id": "021",
+    "filename": "img_21.jpg",
+    "folder": "Men-Cloths",
+    "name": "Red Men's Top 21",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "red"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 2500
+  },
+  {
+    "id": "022",
+    "filename": "img_22.jpg",
+    "folder": "Men-Cloths",
+    "name": "Black Men's Top 22",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "black",
+      "grey"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 4000
+  },
+  {
+    "id": "023",
+    "filename": "img_23.jpg",
+    "folder": "Men-Cloths",
+    "name": "Black Men's Top 23",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "black",
+      "white"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 4100
+  },
+  {
+    "id": "024",
+    "filename": "img_24.jpg",
+    "folder": "Men-Cloths",
+    "name": "Black Men's Top 24",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "black",
+      "white"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3800
+  },
+  {
+    "id": "025",
+    "filename": "img_25.jpg",
+    "folder": "Men-Cloths",
+    "name": "Teal Men's Top 25",
+    "gender": "men",
+    "type": "upper",
+    "colors": [
+      "teal"
+    ],
+    "style": "casual",
+    "body_shapes": [
+      "rectangle",
+      "trapezoid",
+      "inverted_triangle",
+      "triangle"
+    ],
+    "price": 3000
+  },
+
+  {
+    "id": "026",
+    "filename": "img_01.jpg",
+    "folder": "Women-Cloths",
+    "name": "Red Women's Top 26",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["red", "white"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3500
+  },
+  {
+    "id": "027",
+    "filename": "img_02.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 27",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 4200
+  },
+  {
+    "id": "028",
+    "filename": "img_03.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 28",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 4100
+  },
+  {
+    "id": "029",
+    "filename": "img_04.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 29",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3900
+  },
+  {
+    "id": "030",
+    "filename": "img_05.jpg",
+    "folder": "Women-Cloths",
+    "name": "White Women's Top 30",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["white", "red"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3700
+  },
+  {
+    "id": "031",
+    "filename": "img_06.jpg",
+    "folder": "Women-Cloths",
+    "name": "White Women's Top 31",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["white", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3600
+  },
+  {
+    "id": "032",
+    "filename": "img_07.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 32",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 4000
+  },
+  {
+    "id": "033",
+    "filename": "img_08.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 33",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 4100
+  },
+  {
+    "id": "034",
+    "filename": "img_09.jpg",
+    "folder": "Women-Cloths",
+    "name": "Grey Women's Top 34",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3000
+  },
+  {
+    "id": "035",
+    "filename": "img_10.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 35",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 4200
+  },
+  {
+    "id": "036",
+    "filename": "img_11.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 36",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 4100
+  },
+  {
+    "id": "037",
+    "filename": "img_12.jpg",
+    "folder": "Women-Cloths",
+    "name": "White Women's Top 37",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["white", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3500
+  },
+  {
+    "id": "038",
+    "filename": "img_13.jpg",
+    "folder": "Women-Cloths",
+    "name": "White Women's Top 38",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["white", "black"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3600
+  },
+  {
+    "id": "039",
+    "filename": "img_14.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 39",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 4000
+  },
+  {
+    "id": "040",
+    "filename": "img_15.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 40",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3900
+  },
+  {
+    "id": "041",
+    "filename": "img_16.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 41",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "white"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3800
+  },
+  {
+    "id": "042",
+    "filename": "img_17.jpg",
+    "folder": "Women-Cloths",
+    "name": "Grey Women's Top 42",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["grey", "black"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3200
+  },
+  {
+    "id": "043",
+    "filename": "img_18.jpg",
+    "folder": "Women-Cloths",
+    "name": "Red Women's Top 43",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["red", "white"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3400
+  },
+  {
+    "id": "044",
+    "filename": "img_19.jpg",
+    "folder": "Women-Cloths",
+    "name": "Red Women's Top 44",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["red"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3300
+  },
+  {
+    "id": "045",
+    "filename": "img_20.jpg",
+    "folder": "Women-Cloths",
+    "name": "White Women's Top 45",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["white", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3700
+  },
+  {
+    "id": "046",
+    "filename": "img_21.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 46",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "white"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 4200
+  },
+  {
+    "id": "047",
+    "filename": "img_22.jpg",
+    "folder": "Women-Cloths",
+    "name": "Blue Women's Top 47",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["blue", "white"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3500
+  },
+  {
+    "id": "048",
+    "filename": "img_23.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 48",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "grey"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 4100
+  },
+  {
+    "id": "049",
+    "filename": "img_24.jpg",
+    "folder": "Women-Cloths",
+    "name": "Black Women's Top 49",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["black", "navy"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 4000
+  },
+  {
+    "id": "050",
+    "filename": "img_25.jpg",
+    "folder": "Women-Cloths",
+    "name": "Brown Women's Top 50",
+    "gender": "women",
+    "type": "upper",
+    "colors": ["brown", "white"],
+    "style": "casual",
+    "body_shapes": ["hourglass", "rectangle", "pear", "apple", "inverted_triangle"],
+    "price": 3800
+  }
+]

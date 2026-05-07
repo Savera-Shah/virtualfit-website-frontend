@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1 class="page-title">
+
+    {% if category %}
+        {{ category.capitalize() }} Collection
+    {% else %}
+        All Products
+    {% endif %}
+
+</h1>
+
+<div class="grid">
+
+{% for p in products %}
+
+<div class="card">
+
+    <img src="{{ url_for('static', filename=p.image) }}">
+
+    <h3>{{ p.name }}</h3>
+
+    <p>Rs {{ p.price }}</p>
+
+    <!-- VIEW BUTTON -->
+    <button onclick='viewProduct(
+        "{{ p.image }}",
+        "{{ p.name }}",
+        "{{ p.price }}",
+        "{{ p.description }}"
+    )'>
+        View
+    </button>
+
+    <!-- TRYON -->
+    <button onclick='goTry("{{ p.image }}")'>
+        Try-On
+    </button>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}

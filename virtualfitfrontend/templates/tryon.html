@@ -1,0 +1,153 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Virtual Try-On</h1>
+
+<!-- TRYON CONTAINER -->
+<div class="tryon-container">
+
+    <!-- LEFT SIDE -->
+    <div class="left-box">
+
+        <h3>Upload Your Image</h3>
+
+        <input type="file"
+               id="fileInput"
+               accept="image/*">
+
+        <div class="preview-box">
+
+            <h4>Your Preview</h4>
+
+            <img id="userPreview">
+
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE -->
+    <div class="right-box">
+
+        <h3>Selected Dress</h3>
+
+        <div class="selected-box">
+
+            <!-- SELECTED DRESS -->
+            <img id="dressPreview"
+                 src="{{ url_for('static', filename=img) }}">
+
+        </div>
+
+        <button onclick="generate()">
+            Generate Try-On
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ========================= -->
+<!-- RECOMMENDATIONS -->
+<!-- ========================= -->
+
+<section class="recommend-section">
+
+    <h2>Recommended For You</h2>
+
+    <div class="recommend-slider">
+
+        {% for p in recommended %}
+
+        <div class="recommend-card">
+
+            <!-- IMAGE -->
+            <img src="{{ url_for('static', filename=p.image) }}">
+
+            <!-- NAME -->
+            <h4>{{ p.name }}</h4>
+
+            <!-- PRICE -->
+            <p>Rs {{ p.price }}</p>
+
+
+            <!-- BUTTONS -->
+            <div class="recommend-btns">
+
+                <!-- VIEW -->
+                <button onclick='viewProduct(
+                    "{{ p.image }}",
+                    "{{ p.name }}",
+                    "{{ p.price }}",
+                    "{{ p.description }}"
+                )'>
+
+                    View
+
+                </button>
+
+
+                <!-- TRYON -->
+                <button onclick='goTry("{{ p.image }}")'>
+
+                    Try-On
+
+                </button>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+<!-- PAGE JS -->
+<script>
+
+const fileInput = document.getElementById("fileInput");
+
+const userPreview = document.getElementById("userPreview");
+
+
+// IMAGE UPLOAD
+fileInput.addEventListener("change", function () {
+
+    const file = this.files[0];
+
+    if (file) {
+
+        const reader = new FileReader();
+
+        reader.onload = function(e) {
+
+            userPreview.src = e.target.result;
+        }
+
+        reader.readAsDataURL(file);
+    }
+
+});
+
+
+// TRYON BUTTON
+function generate() {
+
+    if (!userPreview.src) {
+
+        alert("Please upload your image first!");
+
+        return;
+    }
+
+    alert("AI Try-On Running...");
+}
+
+</script>
+
+{% endblock %}
